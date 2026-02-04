@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a software developer with experience ,in build scalable ,modern,maintainable ,testable ,responsive web application using modern approaches and technologies .
+Sou um desenvolvedor de software com experiência na criação de aplicações web escaláveis, modernas, de fácil manutenção, testáveis ​​e responsivas, utilizando abordagens e tecnologias modernas.
 
 
 ## 🌐 Socials:
